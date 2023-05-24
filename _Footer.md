@@ -1,9 +1,11 @@
 <details>
-<summary>wow!</summary>
+<summary>
+
+Feature Category
+
+</summary>
 <br>
-<details>
-<summary>Feature Category</summary>
-<br>
+
 Content
-</details>
+
 </details>
