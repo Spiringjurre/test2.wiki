@@ -1,5 +1,9 @@
 <details>
 <summary>wow!</summary>
 <br>
-cool, right?
+<details>
+<summary>Feature Category</summary>
+<br>
+Content
+</details>
 </details>
