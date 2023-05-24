@@ -1,7 +1,7 @@
 <details>
 <summary>
 
-Waypoints
+[help](https://www.youtube.com/watch?v=8CdcCD5V-d8&list=RDOvkOOxklAKE&index=8)
 
 </summary>
 <br>
