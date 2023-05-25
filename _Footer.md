@@ -48,6 +48,7 @@ Draws a line from you to the next ordered waypoint
 <summary>
 
 Bestiary
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -60,6 +61,7 @@ content
 <summary>
 
 Better Guis
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -72,6 +74,7 @@ content
 <summary>
 
 Dungeon Routes
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -84,6 +87,7 @@ content
 <summary>
 
 Dungeon Solvers
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -96,6 +100,7 @@ content
 <summary>
 
 Events
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -108,6 +113,7 @@ content
 <summary>
 
 Frag Bot
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -120,6 +126,7 @@ content
 <summary>
 
 Global Settings
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -132,6 +139,7 @@ content
 <summary>
 
 Guild features
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -144,6 +152,7 @@ content
 <summary>
 
 Hud
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -156,6 +165,7 @@ content
 <summary>
 
 Locked Features
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -168,6 +178,7 @@ content
 <summary>
 
 Mining
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -180,6 +191,7 @@ content
 <summary>
 
 Nether
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -192,6 +204,7 @@ content
 <summary>
 
 RngMeter
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -204,6 +217,7 @@ content
 <summary>
 
 Slayer
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -216,6 +230,7 @@ content
 <summary>
 
 Spam Hider
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -228,6 +243,7 @@ content
 <summary>
 
 SpecialMining
+-------------------------------------------------------
 
 </summary>
 <br>
@@ -240,6 +256,7 @@ content
 <summary>
 
 Stat Next To Name
+-------------------------------------------------------
 
 </summary>
 <br>
