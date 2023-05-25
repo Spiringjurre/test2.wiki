@@ -281,7 +281,9 @@ Guild features
 </summary>
 <br>
 
-content
+Shorten guild message prefix - Shortens the “Guild >” to G >”
+
+Bridge bot ign - Allows you to put in an ign to do idk what with
 
 </details>
 
@@ -371,7 +373,7 @@ Locked Features
 </summary>
 <br>
 
-content
+idk, unknown
 
 </details>
 
