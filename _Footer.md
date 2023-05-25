@@ -53,7 +53,12 @@ Bestiary
 </summary>
 <br>
 
-content
+Box around bestiary mobs
+UNKNOWN
+
+Bestiary slots
+Allows you to track your bestiary on your screen
+
 
 </details>
 
