@@ -16,31 +16,25 @@ waypoint commands
 </summary>
 <br>
 
-/addwaypoints [name] [x[ [y] [z] [r?] [g?] [b?] [area?:]
-Allows you to create a waypoint
+/addwaypoints [name] [x[ [y] [z] [r?] [g?] [b?] [area?:] - Allows you to create a waypoint
 
-/delwaypoint [name]
-Allows you to delete a waypoint
+/delwaypoint [name] - Allows you to delete a waypoint
 
-/clearwaypoints 
-allows you to clear all waypoints
+/clearwaypoints  - allows you to clear all waypoints
 
-/savewaypoints
-Copies the waypoints to your clipboard
+/savewaypoints - Copies the waypoints to your clipboard
 
-/loadwaypoints
-Loads waypoints from your clipboard
+/loadwaypoints - Loads waypoints from your clipboard
+
 
 ------------------------------------------------
 </details>
 
 Load waypoints from /patcher sendcoords messages, these will dissapear after 1 minute
 
-Ch waypoints
-Syncs your Crystal Hollows waypoints to those of other users
+Ch waypoints - Syncs your Crystal Hollows waypoints to those of other users
 
-Ordered waypoints line
-Draws a line from you to the next ordered waypoint
+Ordered waypoints line - Draws a line from you to the next ordered waypoint
 
 </details>
 
@@ -53,12 +47,9 @@ Bestiary
 </summary>
 <br>
 
-Box around bestiary mobs
-UNKNOWN
+Box around bestiary mobs - UNKNOWN
 
-Bestiary slots
-Allows you to track your bestiary on your screen
-
+Bestiary slots - Allows you to track your bestiary on your screen
 
 </details>
 
@@ -71,21 +62,15 @@ Better Guis
 </summary>
 <br>
 
-Improve Clicks on SBMENU
-Changes clicks to middle clicks and will use commands if possible
+Improve Clicks on SBMENU - Changes clicks to middle clicks and will use commands if possible
 
-Custom Museum GUI
-Shows a custom GUI fort he museum including: favourite items, weapons%, armor sets%, rarities% and amount of special items donated
+Custom Museum GUI - Shows a custom GUI for the museum including: favourite items, weapons%, armor sets%, rarities% and amount of special items donated
 
-Custom Dungeon Ready GUI
-Shows a custom dungeon ready-up gui allowing you to press a big button to ready up, warns you if there are less than 5 players
+Custom Dungeon Ready GUI - Shows a custom dungeon ready-up gui allowing you to press a big button to ready up, warns you if there are less than 5 players
 
-Inventory Search Bar
-Creates a search bar at the bottom of your inventory, this includes a calculator
+Inventory Search Bar - Creates a search bar at the bottom of your inventory, this includes a calculator
 
-Custom hp and mana bar
-Hides your armor and hunger bar, creates custom bars for hp and mana
-
+Custom hp and mana bar - Hides your armor and hunger bar, creates custom bars for hp and mana
 
 </details>
 
@@ -111,101 +96,68 @@ Dungeon Solvers
 </summary>
 <br>
 
+Correct Livid Finder - Highlights the real Livid in the f5 boss fight
 
-Correct Livid Finder
-Highlights the real Livid in the f5 boss fight
+Show Livid hp - Shows the nametag of the correct Livid
 
-Show Livid hp
-Shows the nametag of the correct Livid
+Correct Livid hp Location -Allows you to move the location of the Show Livid hp mod
 
-Correct Livid hp Location
-Allows you to move the location of the Show Livid hp mod
+Put a box around the correct Livid - Shows a box around the Livid you need to kill
 
-Put a box around the correct Livid
-Puts a box around the Livid you need to kill
+Hide nametags of incorrect Livids - Hides the nametags of the Livids you don’t need to kill
 
-Hide nametags of incorrect Livids
-Hides the nametags of the Livids you don’t need to kill
+Spirit bow timer - Shows a timer on your screen to show when the spirit bow will self-destruct
 
-Spirit bow timer
-Shows a timer on your screen to show when the spirit bow will self-destruct
+Spirit bow destroy timer location - Allows you to edit the location of the Spirit bow timer
 
-Spirit bow destroy timer location
-Allows you to edit the location of the Spirit bow timer
+Spirit bear timer - Shows a timer on your screen for when the spirit bear will spawn
 
-Spirit bear timer
-Shows a timer on your screen for when the spirit bear will spawn
+Spirit bear spawn timer location - Allowes you to edit the location of the spirit bear timer
 
-Spirit bear spawn timer location
-Allowes you to edit the location of the spirit bear timer
+Fire freeze timer - Shows a timer on your screen for when to fire freeze in f3 / m3
 
-Fire freeze timer
-Shows a timer on your screen for when to fire freeze in f3 / m3
+Fire freeze timer location - Allows you to edit the location of the fire freeze timer
 
-Fire freeze timer location
-Allows you to edit the location of the fire freeze timer
+Blood camp assist - Shows a rough estimate of where the blood mobs will spawn
 
-Blood camp assist
-Shows a rough estimate of where the blood mobs will spawn
+Run speed and exp rates - Shows you the dungeon run speed and how much xp you would get per hour
 
+Run speed and exp rates location - Allows you to edit the location of the run speed and exp rates information
 
-Run speed and exp rates
-Shows you the dungeon run speed and how much xp you would get per hour
+Show score calculation - Calculates the score you will get at the end of the dungeon
 
-Run speed and exp rates location
-Allows you to edit the location of the run speed and exp rates information
+Score calculation location - Allows you to edit the location of the score calculation
 
-Show score calculation
-Calculates the score you will get at the end of the dungeon
+Blaze puzzle solver - Helps you kill the right blaze in order
 
-Score calculation location
-Allows you to edit the location of the score calculation
+Terracotter respawn timer - Shows a timer above the terracotta for when it’s going to respawn
 
-Blaze puzzle solver
-Helps you kill the right blaze in order
+Bonzo / spirit mask timer - Shows on your screen when your bonzo mask / spirit mask is ready
 
-Terracotter respawn timer
-Shows a timer above the terracotta for when it’s going to respawn
+Bonzo / spirit mask location - Allows you to edit the location of the bonzo / spirit mask timer
 
-Bonzo / spirit mask timer 
-Shows on your screen when your bonzo mask / spirit mask is ready
+Spirit mask timer outside dungeons - Shows the spirit mask timer also outside of dungeons
 
-Bonzo / spirit mask location
-Allows you to edit the location of the bonzo / spirit mask timer
+Bonzo mask proc’ed alert - Shows a title on your screen when your bonzo mask proc’s
 
-Spirit mask timer outside dungeons
-Shows the spirit mask timer also outside of dungeons
-
-Bonzo mask proc’ed alert
-Shows a title on your screen when your bonzo mask proc’s
+Bonzo mask proc’ed message - Allows you to change the title that appears on your screen when your bonzo mask procs
 
 
-Bonzo mask proc’ed message
-Allows you to change the title that appears on your screen when your bonzo mask procs
+Spirit mask proc’ed alert - Shows a title on your screen when your spirit mask procs
 
-Spirit mask proc’ed alert
-Shows a title on your screen when your spirit mask procs
+Spirit mask proc’ed message - Allows you to change the title that appears on your screen when your spirit mask procs
 
-Spirit mask proc’ed message
-Allows you to change the title that appears on your screen when your spirit mask procs
+Change withermancer death message to forgor - UNKNOWN
 
-Change withermancer death message to forgor
-UNKNOWN
+Waypoints for P3 F7 / M7 - Shows waypoints for unfinished terminals in stage 3 of the f7 / m7 boss fight
 
-Waypoints for P3 F7 / M7
-Shows waypoints for unfinished terminals in stage 3 of the f7 / m7 boss fight
+Show how many terminals / devices all players did - Tells you how many terminals / devices all players did at the end of stage 3 in the f7 / m7 boss fight
 
-Show how many terminals / devices all players did
-Tells you how many terminals / devices all players did at the end of stage 3 in the f7 / m7 boss fight
+Ice Spray dop ping - Shows a big title on your screen when you drop an ice spray wand
 
-Ice Spray dop ping
-Shows a big title on your screen when you drop an ice spray wand
+M3 / f3 gaurdian hp - Shows how many hp the guardians have on top of the guardians
 
-M3 / f3 gaurdian hp
-Shows how many hp the guardians have on top of the guardians
-
-Stair stonk helper
-Shows a line on where you need to drop through the stairs
+Stair stonk helper - Shows a line on where you need to drop through the stairs
 
 </details>
 
@@ -217,48 +169,32 @@ Events
 
 </summary>
 <br>
+Load burrials from particles - Toggle finding Diana burrials from particles
+Estimate burrial location from ability - Shows a line and box on where the mod thinks the next burrial is. Requires default hypixel music disabled, particles on and audio on
 
-Load burrials from particles
-Toggle finding Diana burrials from particles
-Estimate burrial location from ability
-Shows a line and box on where the mod thinks the next burrial is. Requires default hypixel music disabled, particles on and audio on
+Show other users inquis locations - If disabled other people can’t see your Inquisitors
 
-Show other users inquis locations
-If disabled other people can’t see your Inquisitors
+show cool title when someone’s inquis spawned - shows a title on your screen when someone spawned an Inquisitor for lootshare
 
-show cool title when someone’s inquis spawned
-shows a title on your screen when someone spawned an Inquisitor for lootshare
+only send inquis ping to party members - only sends the inquisitor title to your party members (if you are in a party)
 
-only send inquis ping to party members
-only sends the inquisitor title to your party members (if you are in a party)
+only receive inquisitor pings from party members - only let’s you get titles on your screen from your party members
 
-only receive inquisitor pings from party members
-only let’s you get titles on your screen from your party members
+render mythological mobs hp on your screen - Shows the hp of the mythological mobs somewhere on your screen
 
-render mythological mobs hp on your screen
-Shows the hp of the mythological mobs somewhere on your screen
+Mythological mobs hp location - Allows you to change the location of the mythological mobs hp
 
-Mythological mobs hp location
-Allows you to change the location of the mythological mobs hp
+Tia fairy task thingo - Solver for the fairy relays
 
-Tia fairy task thingo
-Solver for the fairy relays
+Shiny blocks highlight - Highlights ender nodes / shiny blocks in the end
 
-Shiny blocks highlight
-Highlights ender nodes / shiny blocks in the end
+Glowing mushrooms highlight - Highlights glowing mushrooms
 
-Glowing mushrooms highlight
-Highlights glowing mushrooms
+Trevor theodite solver  - Shows you where the animal is you need to hunt
 
-Trevor theodite solver 
-Shows you where the animal is you need to hunt
+block zapper farm cooldown - warns you if your block zapper is on cooldown
 
-block zapper farm cooldown
-warns you if your block zapper is on cooldown
-
-USE MANA REMINDER
-Reminds you to use your mana for bingo goal
-
+USE MANA REMINDER - Reminds you to use your mana for bingo goal
 
 </details>
 
@@ -271,8 +207,7 @@ Frag Bot
 </summary>
 <br>
 
-/fragbot
-Makes you auto-accept party invites to act as a fragbot
+/fragbot - Makes you auto-accept party invites to act as a fragbot
 
 </details>
 
@@ -285,79 +220,53 @@ Global Settings
 </summary>
 <br>
 
-Api key
-Allows you to put in your Hypixel api key
+Api key - Allows you to put in your Hypixel api key
 
-Verify api key
-Makes sure your api key is working when you click on the button
+Verify api key - Makes sure your api key is working when you click on the button
 
-Run /api new
-Automatically runs /api new for you when you click the button
+Run /api new - Automatically runs /api new for you when you click the button
 
-Attempt to load api key from other mods
-Will scan other mods to see if your api key is in there
+Attempt to load api key from other mods - Will scan other mods to see if your api key is in there
 
-Send chat update available for all updates
-If disabled it will notify you less  about new updates 
+Send chat update available for all updates - If disabled it will notify you less  about new updates 
 
+Dark theme - Changes the soopyv2 menu to the dark theme
 
-Dark theme
-Changes the soopyv2 menu to the dark theme
+Hide falling blocks - Hides blocks that are falling like sand and anvils
 
-Hide falling blocks
-Hides blocks that are falling like sand and anvils
+Ingame twitch bot commands - Allows you to use the commands of the twitch bot but ingame, eg -sa
 
-Ingame twitch bot commands
-Allows you to use the commands of the twitch bot but ingame, eg -sa
+Replace [hand] with your currently held item - If you type [hand] in chat it will replace it with your currently held item
 
-Replace [hand] with your currently held item
-If you type [hand] in chat it will replace it with your currently held item
+(Approximate) Item worth in lore - Shows the item worth including enchantsments and other stuff
 
-(Approximate) Item worth in lore
-Shows the item worth including enchantsments and other stuff
+Show hecatomb enchant info in lore - Shows how much progress you have made for that item’s hecatomb enchant
 
-Show hecatomb enchant info in lore
-Shows how much progress you have made for that item’s hecatomb enchant
+Show champion enchant info in lore - Shows how much progress you have made for that item’s champion enchant
 
-Show champion enchant info in lore
-Shows how much progress you have made for that item’s champion enchant
+Thunder bottle progress display - Shows you how much progress you have made on your thunder bottle
 
-Thunder bottle progress display
-Shows you how much progress you have made on your thunder bottle
+Thunder bottle progress display location - Allows you to change where the thunder bottle progress is displayed
 
-Thunder bottle progress display location
-Allows you to change where the thunder bottle progress is displayed
+Thunder bottle full alert - Alerts you when your thunder bottle is completely filled up
 
-Thunder bottle full alert
-Alerts you when your thunder bottle is completely filled up
+Use old master stars - Replaces the ([amount of master stars]) after the item with the old master stars 
 
+Sba item pick up log - Has the same pick up log like sba but adds the old master stars
 
-Use old master stars
-Replaces the ([amount of master stars]) after the item with the old master stars 
+Sba item pick up log location - Allows you to change the location of the sba item pick up log
 
-Sba item pick up log
-Has the same pick up log like sba but adds the old master stars
+Pickup log line limit - Allows you to change the maximum amount of lines the sba item pick up log can have
 
-Sba item pick up log location
-Allows you to change the location of the sba item pick up log
+Fancy vanquisher alert - Alerts you when a vanquisher spawns
 
-Pickup log line limit
-Allows you to change the maximum amount of lines the sba item pick up log can have
+Fancy sea creatures alert - Alerts you when you have caught x creature (main toggle)
 
-Fancy vanquisher alert
-Alerts you when a vanquisher spawns
+Fancy thunder alert - Alerts you when you have caught a Thunder sea creature
 
-Fancy sea creatures alert
-Alerts you when you have caught x creature (main toggle)
+Fancy jawbus alert - Alerts you when you have caught a Lord Jawbus sea creature
 
-Fancy thunder alert
-Alerts you when you have caught a Thunder sea creature
-
-Fancy jawbus alert
-Alerts you when you have caught a Lord Jawbus sea creature
-
-Image overlay thingo
-3-5 business days
+Image overlay thingo - 3-5 business days
 
 </details>
 
@@ -383,7 +292,71 @@ Hud
 </summary>
 <br>
 
-content
+Fps enabled - Shows your fps on your screen
+
+Fast fps update - Makes the fps update more than once a second
+
+Low fps display - Displays the minimum fps next to your fps (useful for finding frame drops)
+
+Show fps - Allows you to edit the location of the fps meter
+
+Show cps - Shows your cps (clicks per second) on your screen
+
+Cps include right click - Also includes right clicks in the cps counter
+
+Cps seperate right click - Adds a second value for right clicks per second
+
+Cps location - Allows you to change the location of the cps counter
+
+Show current pet -Shows your current pet on your screen
+
+Pet location - Allows you to change the location of your current pet (on your screen)
+
+Scan pets menu gui for selected pet - Can be disabled for less lag in the pets menu
+
+Show location - Shows you location (x, y, z) on your screen
+
+Show soulfloww - Shows your internalized soulflow on your screen
+
+Show when 0 soulflow - Shows / hides your soulflow counter if you have 0 internalized soulflow
+
+Soulflow location - Allows you to edit the location of your soulflow counter
+
+Show lobby tps - Shows the tps of your lobby (best = 20)
+
+Show wither impact colldown - Shows a timer on your screen for the wither impact ability on your hyperion
+
+Show current playing spotify song - Shows the current song that is playing on the desktop version of spotify on your screen
+
+Spotify location - Allows you to edit the location of the spotify text
+
+Show current lobby day - Shows the current day of the lobby you are in
+
+Lobby day location - Allows you to edit the location of the current lobby day text
+
+Show current lobby day ONLY WHEN under day 30 - Only shows the lobby day if it’s under day 30
+
+Alert when pots are about to run out - Alerts you when your potion effects are about to run out (in chat)
+
+Show pots on Hud - Shows your current potions on your screen
+
+Pots Hud location - Allows you to change the location of the potion timer
+
+Hud stat slot ## - Allows you to display any stat on your Hud eg: deaths, fishing xp
+
+Hud stat ## location - Allows you to edit the location of a Hud stat
+
+Show dragon damages - Will show the top 3 damagers + you somewhere on your screen (end dragon fights)
+
+Damage location - Allows you to change the location of the show dragon damages mod
+
+Spider den thundering timer - Will show a timer for how long it will thunder in the Spider’s den
+
+Thunder timer element - Allows you to change the location of the thunder timer
+
+Spider den RAIN timer - Shows a timer for how long it will rain in the Spider’s den
+
+Packets / second - Debug thingy, don’t worry about it
 
 </details>
 
