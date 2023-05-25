@@ -455,7 +455,11 @@ RngMeter
 </summary>
 <br>
 
-content
+RNG Meter info display – shows you the rng meter of the thing you’re currently doing
+
+Slayer meter reset alert – alerts you when your slayer RNG Meter resets
+
+Slayer RNG drop title – shows a big title on your screen if you drop a RNG drop
 
 </details>
 
