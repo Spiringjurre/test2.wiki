@@ -71,7 +71,21 @@ Better Guis
 </summary>
 <br>
 
-content
+Improve Clicks on SBMENU
+Changes clicks to middle clicks and will use commands if possible
+
+Custom Museum GUI
+Shows a custom GUI fort he museum including: favourite items, weapons%, armor sets%, rarities% and amount of special items donated
+
+Custom Dungeon Ready GUI
+Shows a custom dungeon ready-up gui allowing you to press a big button to ready up, warns you if there are less than 5 players
+
+Inventory Search Bar
+Creates a search bar at the bottom of your inventory, this includes a calculator
+
+Custom hp and mana bar
+Hides your armor and hunger bar, creates custom bars for hp and mana
+
 
 </details>
 
@@ -84,7 +98,7 @@ Dungeon Routes
 </summary>
 <br>
 
-content
+3-5 business days
 
 </details>
 
@@ -97,7 +111,101 @@ Dungeon Solvers
 </summary>
 <br>
 
-content
+
+Correct Livid Finder
+Highlights the real Livid in the f5 boss fight
+
+Show Livid hp
+Shows the nametag of the correct Livid
+
+Correct Livid hp Location
+Allows you to move the location of the Show Livid hp mod
+
+Put a box around the correct Livid
+Puts a box around the Livid you need to kill
+
+Hide nametags of incorrect Livids
+Hides the nametags of the Livids you don’t need to kill
+
+Spirit bow timer
+Shows a timer on your screen to show when the spirit bow will self-destruct
+
+Spirit bow destroy timer location
+Allows you to edit the location of the Spirit bow timer
+
+Spirit bear timer
+Shows a timer on your screen for when the spirit bear will spawn
+
+Spirit bear spawn timer location
+Allowes you to edit the location of the spirit bear timer
+
+Fire freeze timer
+Shows a timer on your screen for when to fire freeze in f3 / m3
+
+Fire freeze timer location
+Allows you to edit the location of the fire freeze timer
+
+Blood camp assist
+Shows a rough estimate of where the blood mobs will spawn
+
+
+Run speed and exp rates
+Shows you the dungeon run speed and how much xp you would get per hour
+
+Run speed and exp rates location
+Allows you to edit the location of the run speed and exp rates information
+
+Show score calculation
+Calculates the score you will get at the end of the dungeon
+
+Score calculation location
+Allows you to edit the location of the score calculation
+
+Blaze puzzle solver
+Helps you kill the right blaze in order
+
+Terracotter respawn timer
+Shows a timer above the terracotta for when it’s going to respawn
+
+Bonzo / spirit mask timer 
+Shows on your screen when your bonzo mask / spirit mask is ready
+
+Bonzo / spirit mask location
+Allows you to edit the location of the bonzo / spirit mask timer
+
+Spirit mask timer outside dungeons
+Shows the spirit mask timer also outside of dungeons
+
+Bonzo mask proc’ed alert
+Shows a title on your screen when your bonzo mask proc’s
+
+
+Bonzo mask proc’ed message
+Allows you to change the title that appears on your screen when your bonzo mask procs
+
+Spirit mask proc’ed alert
+Shows a title on your screen when your spirit mask procs
+
+Spirit mask proc’ed message
+Allows you to change the title that appears on your screen when your spirit mask procs
+
+Change withermancer death message to forgor
+UNKNOWN
+
+Waypoints for P3 F7 / M7
+Shows waypoints for unfinished terminals in stage 3 of the f7 / m7 boss fight
+
+Show how many terminals / devices all players did
+Tells you how many terminals / devices all players did at the end of stage 3 in the f7 / m7 boss fight
+
+Ice Spray dop ping
+Shows a big title on your screen when you drop an ice spray wand
+
+M3 / f3 gaurdian hp
+Shows how many hp the guardians have on top of the guardians
+
+Stair stonk helper
+Shows a line on where you need to drop through the stairs
 
 </details>
 
@@ -110,7 +218,47 @@ Events
 </summary>
 <br>
 
-content
+Load burrials from particles
+Toggle finding Diana burrials from particles
+Estimate burrial location from ability
+Shows a line and box on where the mod thinks the next burrial is. Requires default hypixel music disabled, particles on and audio on
+
+Show other users inquis locations
+If disabled other people can’t see your Inquisitors
+
+show cool title when someone’s inquis spawned
+shows a title on your screen when someone spawned an Inquisitor for lootshare
+
+only send inquis ping to party members
+only sends the inquisitor title to your party members (if you are in a party)
+
+only receive inquisitor pings from party members
+only let’s you get titles on your screen from your party members
+
+render mythological mobs hp on your screen
+Shows the hp of the mythological mobs somewhere on your screen
+
+Mythological mobs hp location
+Allows you to change the location of the mythological mobs hp
+
+Tia fairy task thingo
+Solver for the fairy relays
+
+Shiny blocks highlight
+Highlights ender nodes / shiny blocks in the end
+
+Glowing mushrooms highlight
+Highlights glowing mushrooms
+
+Trevor theodite solver 
+Shows you where the animal is you need to hunt
+
+block zapper farm cooldown
+warns you if your block zapper is on cooldown
+
+USE MANA REMINDER
+Reminds you to use your mana for bingo goal
+
 
 </details>
 
@@ -123,7 +271,8 @@ Frag Bot
 </summary>
 <br>
 
-content
+/fragbot
+Makes you auto-accept party invites to act as a fragbot
 
 </details>
 
@@ -136,7 +285,79 @@ Global Settings
 </summary>
 <br>
 
-content
+Api key
+Allows you to put in your Hypixel api key
+
+Verify api key
+Makes sure your api key is working when you click on the button
+
+Run /api new
+Automatically runs /api new for you when you click the button
+
+Attempt to load api key from other mods
+Will scan other mods to see if your api key is in there
+
+Send chat update available for all updates
+If disabled it will notify you less  about new updates 
+
+
+Dark theme
+Changes the soopyv2 menu to the dark theme
+
+Hide falling blocks
+Hides blocks that are falling like sand and anvils
+
+Ingame twitch bot commands
+Allows you to use the commands of the twitch bot but ingame, eg -sa
+
+Replace [hand] with your currently held item
+If you type [hand] in chat it will replace it with your currently held item
+
+(Approximate) Item worth in lore
+Shows the item worth including enchantsments and other stuff
+
+Show hecatomb enchant info in lore
+Shows how much progress you have made for that item’s hecatomb enchant
+
+Show champion enchant info in lore
+Shows how much progress you have made for that item’s champion enchant
+
+Thunder bottle progress display
+Shows you how much progress you have made on your thunder bottle
+
+Thunder bottle progress display location
+Allows you to change where the thunder bottle progress is displayed
+
+Thunder bottle full alert
+Alerts you when your thunder bottle is completely filled up
+
+
+Use old master stars
+Replaces the ([amount of master stars]) after the item with the old master stars 
+
+Sba item pick up log
+Has the same pick up log like sba but adds the old master stars
+
+Sba item pick up log location
+Allows you to change the location of the sba item pick up log
+
+Pickup log line limit
+Allows you to change the maximum amount of lines the sba item pick up log can have
+
+Fancy vanquisher alert
+Alerts you when a vanquisher spawns
+
+Fancy sea creatures alert
+Alerts you when you have caught x creature (main toggle)
+
+Fancy thunder alert
+Alerts you when you have caught a Thunder sea creature
+
+Fancy jawbus alert
+Alerts you when you have caught a Lord Jawbus sea creature
+
+Image overlay thingo
+3-5 business days
 
 </details>
 
