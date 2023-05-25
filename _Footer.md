@@ -36,6 +36,8 @@ Ch waypoints - Syncs your Crystal Hollows waypoints to those of other users
 
 Ordered waypoints line - Draws a line from you to the next ordered waypoint
 
+Ordered waypoints – if you have numbered waypoints it will automatically sort them if you do: /loadwaypoints, /converttoorder, /clearwaypoints, /loadorderedwaypoints
+
 </details>
 
 <details>
