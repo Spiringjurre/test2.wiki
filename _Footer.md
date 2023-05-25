@@ -384,7 +384,36 @@ Mining
 </summary>
 <br>
 
-content
+Show bal hp – will guess how much hp bal has left
+
+Show bal hp and respawn timer Hud – Will show bal’s hp and when he’s gonna respawn on your screen
+
+Hud location – allows you to change the location of the bal hp and respawn timer
+
+Bal pet alert – alerts you when you have dropped a bal pet so you don’t lose it
+
+Show unlocked gemstone slots – will show all the unlocked gemstone slots on an item
+
+Show contained gemstones – shows the gemstones currently applied to an item
+
+Show compact blocks in the current session – Shows the progress you have gained for that item’s compact in this session
+
+Hud location – allows you to change the location of the show compact progress in the current session
+
+Only show compact progress when its above 0 – hides the compact counter if it’s 0
+
+Show $/h made from gemstone mining - shows how much money you will make per hour whilst gemstone mining on your screen
+Hud location – allows you to change the location of the show $/h made from gemstone mining
+
+Force npc price - Uses the npc sell price for the show $/h made from gemstone mining (more accurate for ironman players)
+
+Show the current and next crystal hollows event -  shows the current and next mining event in the crystal hollows using data from other Soopy users
+
+Hud location – allows you to change the location of how the current and next crystal hollows event
+
+Metal detector solver -  shows you where to go using the metal detector in the Mines of Divan (Crystal Hollows)
+
+Alert when all 4 tools in inventory – alerts you when you have all the tools in the Mines of Divan
 
 </details>
 
