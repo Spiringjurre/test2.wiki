@@ -47,7 +47,7 @@ Bestiary
 </summary>
 <br>
 
-Box around bestiary mobs - UNKNOWN
+Box around bestiary mobs - Shows a box around certain bestiary mobs
 
 Bestiary slots - Allows you to track your bestiary on your screen
 
@@ -147,7 +147,7 @@ Spirit mask proc’ed alert - Shows a title on your screen when your spirit mask
 
 Spirit mask proc’ed message - Allows you to change the title that appears on your screen when your spirit mask procs
 
-Change withermancer death message to forgor - UNKNOWN
+Change withermancer death message to forgor – changes <player> was killed by Withermancer to <player> forgor.
 
 Waypoints for P3 F7 / M7 - Shows waypoints for unfinished terminals in stage 3 of the f7 / m7 boss fight
 
