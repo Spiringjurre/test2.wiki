@@ -428,7 +428,21 @@ Nether
 </summary>
 <br>
 
-content
+Mastery timer – shows a countdown on the block until it turns red in the dojo
+
+Show next block to stand on for dojo swiftness – shows the next block you should stand on so you don’t fall in the lava in the dojo
+
+Show line for fireball in dojo tenacity – shows the trajectory of the fireballs in the dojo tenacity challenge
+
+Show overlay for zombies in dojo discipline – shows an overlay for the zombies in the dojo discipline challenge so you don’t use the wrong sword 
+
+Shows where you actually have to look for contol dojo task – shows you where to look in the control dojo challenge (accounts for ping)
+
+Show hostage waypoints – shows waypoints for the hostage tasks in the crimson isle
+
+Show timer over rod – shows a timer on your bobber when you cast your rod, usefull for catching slugfish
+
+Nether miniboss nametag Hud – shows the hp of the crimson isle minibosses on your screen (not including magma cube boss)
 
 </details>
 
