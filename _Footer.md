@@ -10,6 +10,7 @@ waypoints
 <summary>
 
 waypoint commands
+--------------------------------------------------------
 
 </summary>
 <br>
