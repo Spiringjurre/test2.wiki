@@ -6,7 +6,39 @@ waypoints
 </summary>
 <br>
 
-content
+<details>
+<summary>
+
+waypoint commands
+
+</summary>
+<br>
+
+/addwaypoints [name] [x[ [y] [z] [r?] [g?] [b?] [area?:]
+Allows you to create a waypoint
+
+/delwaypoint [name]
+Allows you to delete a waypoint
+
+/clearwaypoints 
+allows you to clear all waypoints
+
+/savewaypoints
+Copies the waypoints to your clipboard
+
+/loadwaypoints
+Loads waypoints from your clipboard
+
+------------------------------------------------
+</details>
+
+Load waypoints from /patcher sendcoords messages, these will dissapear after 1 minute
+
+Ch waypoints
+Syncs your Crystal Hollows waypoints to those of other users
+
+Ordered waypoints line
+Draws a line from you to the next ordered waypoint
 
 </details>
 
