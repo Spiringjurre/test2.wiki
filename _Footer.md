@@ -472,7 +472,98 @@ Slayer
 </summary>
 <br>
 
-content
+Show slayer exp on boss kill – tells you the amount of xp you gained off of that slayer boss, also tells you spawn and kill time
+
+Show boss slain alert – alerts you when you have killed your slayer boss
+
+Show bos spawned alert – alerts you when your slayer boss has spawned
+
+Show boss spawn and kill time – shows the spawn and kill time in chat once it’s slain
+
+Boss spawn & kill time using decimal point – allows you to change how many decimal points are displayed in chat for the show boss spawn and kill time feature
+
+Show your boss’s kill time – shows your boss’s kill time in chat after the boss has been slain
+
+Boss kill time using decimal point – allows you to change how many decimal points are displayed in chat for the show boss’s kill time feature
+
+Render the xp of your current slayer on your screen – shows the xp of the current slayer (zombie, spider, wolf) on your screen
+
+Slayer xp location – allows you to change the location of the render the xp of your current slayer on your screen feature
+
+Alert when miniboss spawned nearby – alerts you when you have spawned a miniboss
+
+Also make a sound when miniboss spawned – makes a sound when you spawn a miniboss
+
+Draws boxes around minibosses – creates a box around minibosses so they’re easier to see
+
+Draws boxes around area minibosses – creates boxes around minibosses in specific areas (Voidling Extremists in void sepulture)
+
+Disable miniboss features when your boss spawned – disables all of the miniboss features when your boss spawnes
+
+List nearby miniboss hp on screen – Will show a list of the hp of nearby minibosses
+
+Nearby miniboss hp location – allows you to change the location of the list nearby miniboss hp on screen feature
+
+Also hides mob nametag when it’s dead – improvement for skytils’s hide dead entitiy feature
+
+Box around enderman slayer boss – creates a box around YOUR enderman slayer boss
+
+Box and line to the enderman beacon – highlights the enderman beacon and creates a line so you can find it easier
+
+DinkDonk when beacon is spawned – creates a sound (ding-dong) when the enderman boss spawns a beacon
+
+Beacon DinkDonk but only Dink once – only creates the ding sound from the ding dong sounds when the 
+
+Sound it plays for beacon ping – allows you to customize the sound it plays when the enderman slayer boss spawns a boss
+
+Put a box around the enderman eye things – creates a box around the flying enderman eyes during the enderman slayer phase
+
+Render the enderman hp on your screen -  shows the enderman hp, what phase you are in and if a beacon is spawned on your screen
+
+Eman hp location – allows you to change the location of the enderman hp feature
+
+Eman hyp hits before Dae axe swapping – tells you how many times you need to hit the enderman boss with your hyperion before swapping to you Dae axe
+
+Hyperion damage – here you can enter your hyperion damage for the eman hyp hits before Dae axe swapping (in millions)
+
+Show hits left timing – allows you to change when the hits before dae axe swap by putting in the boss’s health
+
+Thunderlord level – here you can enter the thunderlord level of your hyperion for the eman hyp hits before dae axe swap feature
+
+Hide your summons’ nametags – hides the nametags of your summons so you can see the boss clearly
+
+Warns you when a summon is low – warns you when the health of a summon is low so it doesn’t die
+
+When will it start warning you – here you can put in a number (will be used as a percentage)  for when to warn you that your summon is low
+
+Render the hp of your summons on your screen – shows the hp of your summons on your screen
+
+Summon hp location – allows you to change the location of the hp of your summons (on your screen)
+
+Adds a timer for the boss lazer phase – shows a timer on your screen to show you how long the lazer phase is gonna last
+
+Eman lazer phase timer location – allows you to change the location of the eman lazer phase timer
+
+Show slayer speed and xp rates – shows how much xp you would be getting per hour (including downtime)
+
+Slayer speed and xp rates location – allows you to change the location of the slayer speed and xp rates location
+
+DinkDonk & box for blaze tower – makes a sound and creates a box around a fire pillar during blaze slayer
+
+Shows slayer progress in middle of screen when close – unknown
+
+Slayer progress location – allows you to change the location of the show slayer progress in the middle of screen when close feature
+
+Show other users slayer boss locations – highlights slayer boss locations of other bosses for lootshare
+
+Disable enderman teleportation – Vissually disables enderman teleportation so it looks better
+
+Box around Arachne Keeper – creates a red box around the Arachne keepers so they’re easier to see
+
+Arachne Keeper spawned alert – alerts you when an Arachne Keeper spawned
+
+Nested Endermite spawn alert – alerts you if Nested Endermites spawn from ender nodes (shiny blocks)
+
 
 </details>
 
