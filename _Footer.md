@@ -576,7 +576,23 @@ Spam Hider
 </summary>
 <br>
 
-content
+Hide some messages – hides messages that could be spammy from chat
+
+Move some messsages to spam hider – will move some messages to a second chat
+
+Move spammed chat messages to spam hider – moves messages that are spammed to a second chat
+
+Spam hider text shadow – allows you to choose if the second chat should have a text shadow
+
+Show friend message – change if it should show friend join / leave messages
+
+Show guild message – change if it should show guild join / leave messages
+
+Show pet level message – change if it should show pet level up messages
+
+Remove limited tp msg – completely removes the ‘there are block in the way’ messages
+
+Show autopet rule – change if it should show autopet rule messages
 
 </details>
 
