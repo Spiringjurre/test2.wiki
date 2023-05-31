@@ -605,7 +605,58 @@ SpecialMining
 </summary>
 <br>
 
-content
+Compact powder messages – the same one as in skytils but it supports these settings too
+
+Fix chat messages during double powder – displays the correct amount of powder in powder messages
+
+Suffix of previous message – changes the suffix of a powder chat message if it’s double powder
+
+Powder info on hud – shows all the information of the current powder mining session; if 2x powder is active, how many chests you have opened, how many mithril and how many gemstone powder you have gotten
+
+Powder mining info hud location – allows you to change the location of the powder info on hud feature
+/resetpowderdata – resets the powder data
+
+Mithril & gemstone powder/h – change if it should show mithril and gemstone powder on the powder mining info hud
+
+Chests/h – change if it should shows chests on the powder mining info hud
+
+Reset powder when left ch – resets powder info when you leave ch
+
+Reset powder when left game – resets powder info when you leave the game
+
+Alert when you dug a chest out – alerts you when you have dug up a chest so you don’t miss it
+
+Chest unlock helper – helps you unlock the chests that you dig up
+
+Alert sound for chest alert – plays a sound when you dig up a chest
+
+Gemstone messages hider – hides the “You received 16 rough amethyst gemstones.” Messages
+
+Gemstone messages hider show flawless – shows the gemstone messages if you get a flawless gemstone
+
+Wishing compass message hider – hides the “You received 1 wishing compass.” Messages
+
+Ascension rope hider – hides the “You received 1 ascension rope.” Messages
+
+Show area treasure – what, unkown
+
+Scatha counter hud – shows you alot of information of your screen; kills (worms and scathas), worms killed, scathas killed, worms since scatha, rare scatha pets dropped, epic scatha pets dropped, legendary scatha pets dropped, scathas killed since scatha pet dropped
+
+Scatha counter hud location – allows you to change the location of the scatha counter
+
+Scatha health hud – shows the health of a worm / scatha that you just dug up
+
+Scatha health hud location – allows you to change the location of the scatha health hud feature
+
+/scathaset <thing> <value> - allows you to change values on the scatha counter hud feature
+
+/ss <thing> <value> - does the same as /scathaset
+
+Worm/scatha spawned alert – alerts you when a scatha / worm has spawned
+
+Worm/scatha spawned chat message – sends a chat message when a worm / scatha has spawned
+
+Pet dropped alert – shows a big title on your screen when you dropped a scatha pet
 
 </details>
 
