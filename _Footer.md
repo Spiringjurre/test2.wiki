@@ -669,6 +669,10 @@ Stat Next To Name
 </summary>
 <br>
 
-content
+Pink star next to name – shows that that player is also using soopyv2
+
+Stat to show – allows you to change what stat it should show next to a player’s name
+
+Use ur api key for data loading – uses your own api key to load your stats (if you are connected to the Soopy server)
 
 </details>
